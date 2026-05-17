@@ -2,6 +2,10 @@
 
 这个目录是完整的 Godot HTML 静态站点，可部署到 GitHub Pages、Netlify、Cloudflare Pages、Vercel 或任意静态服务器。
 
+## 已发布地址
+
+https://xinyaowang0126-coder.github.io/lawn-guard-web/
+
 ## 推荐方式：GitHub Pages
 
 1. 新建一个公开 GitHub 仓库。
@@ -24,4 +28,3 @@
 - `.nojekyll`：避免 GitHub Pages 对静态文件做 Jekyll 处理。
 - `_headers`：供 Netlify / Cloudflare Pages 设置 Godot Web 运行所需的响应头。
 - `run_web.bat` / `serve.py`：本地测试用，不影响线上部署。
-
